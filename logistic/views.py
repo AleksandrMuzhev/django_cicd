@@ -24,4 +24,4 @@ class StockViewSet(ModelViewSet):
 
 @api_view(['GET'])
 def sample_view(request):
-    return Response({'message': 'После добавления деплоя - Всем привет!'})
+    return Response({'message': 'После добавления деплоя - Всем привет!!!'})
